@@ -15,7 +15,7 @@
 Mechanical chassis, drivetrain, retractable payload deck, slew-ring turret, two-stage telescoping lift, and parallel-jaw gripper CAD for a four-wheel mecanum mobile manipulator (`rev B`). Designed to fold within a **700 × 700 × 700 mm** start-zone envelope (`700 × 690 × 685 mm` folded) while carrying up to three payload blocks up a **3500 mm (9.7°)** ramp to an elevated **1000 × 1000 mm** drop-off platform.
 
 ---
-
+## REALTIME SIMULATION https://drive.google.com/file/d/1_ZIABBNiRDB6Qk3nwXzBpHye3Yy01zIi/view?usp=drivesdk 
 ## CAD Preview
 
 <p align="center">
